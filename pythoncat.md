@@ -46,14 +46,12 @@ Create a Python program that does the following:
 
 Hello [name], you are [age] years old.
 
-markdown
-Copy code
+
 
 **Expected Output Example:**
 Hello John Doe, you are 20 years old.
 
-yaml
-Copy code
+
 
 ---
 
@@ -62,8 +60,6 @@ Write a Python program that converts temperature from **Celsius** to **Fahrenhei
 
 F = (C * 9/5) + 32
 
-css
-Copy code
 
 - Ask the user to enter a temperature in Celsius.  
 - Display the result in Fahrenheit.  
@@ -72,8 +68,6 @@ Copy code
 Enter temperature in Celsius: 25
 Temperature in Fahrenheit: 77.0
 
-yaml
-Copy code
 
 ---
 
@@ -86,8 +80,7 @@ Write a program that checks whether a number entered by the user is **positive**
 Enter a number: -2
 The number is negative.
 
-yaml
-Copy code
+
 
 ---
 
@@ -102,8 +95,7 @@ Write a Python program that asks for a user’s age and prints whether they are:
 Enter your age: 45
 You are an Adult.
 
-yaml
-Copy code
+
 
 ---
 
@@ -115,8 +107,7 @@ Write a program that prints all even numbers between 1 and 20.
 **Expected Output:**
 2 4 6 8 10 12 14 16 18 20
 
-yaml
-Copy code
+
 
 ---
 
@@ -127,8 +118,7 @@ Write a program that asks the user for a number `n` and prints the **sum of all 
 Enter a number: 5
 Sum = 15
 
-yaml
-Copy code
+
 
 ---
 
@@ -143,8 +133,7 @@ Then, use the function to display the square of 5, 9, and 12.
 81
 144
 
-yaml
-Copy code
+
 
 ---
 
@@ -178,8 +167,7 @@ Enter student name: Alice
 Enter marks: 82
 Alice, your grade is A.
 
-yaml
-Copy code
+
 
 ---
 
